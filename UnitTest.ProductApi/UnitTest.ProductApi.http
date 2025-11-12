@@ -1,0 +1,6 @@
+@UnitTest.ProductApi_HostAddress = http://localhost:5029
+
+GET {{UnitTest.ProductApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

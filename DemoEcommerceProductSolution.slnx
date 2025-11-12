@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="../Demo_E-commerce/EcommerceSharedLibrary/EcommerceSharedLibrary.csproj" />
+    <Project Path="ProductApi.Application/ProductApi.Application.csproj" />
+    <Project Path="ProductApi.Domain/ProductApi.Domain.csproj" />
+    <Project Path="ProductApi.Infrastructure/ProductApi.Infrastructure.csproj" />
+    <Project Path="ProducTApi.Presentation/ProducTApi.Presentation.csproj" Id="599a799c-73e3-447e-92fc-b0542b28901f" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="UnitTestProject/UntitTest.ProductApi.csproj" Id="41f1d142-7a3f-43f7-96c4-521596245418" />
+  </Folder>
+</Solution>
